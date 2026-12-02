@@ -9,17 +9,17 @@ The **Engine Simulation Toolkit Custom Device** provides a configuration-based e
 
 ## LabVIEW Source Code Version
 
-LabVIEW 2024
+LabVIEW 2027
 
 ## Dependencies
 
 ### Running the custom device
 
-- [VeriStand 2024 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html)
+- [VeriStand 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 and later are built on .NET Core)
 
 ### Developing or building from source
 
-- [LabVIEW 2024 or later](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
+- [LabVIEW 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
 - [LabVIEW Real-Time Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-real-time-module.html)
 - [LabVIEW FPGA Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-fpga-module.html)
 - [NI R Series Multifunction RIO](https://www.ni.com/en-us/support/downloads/drivers/download.ni-r-series-multifunction-rio.html)
